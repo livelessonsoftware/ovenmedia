@@ -1,7 +1,7 @@
 version: "3.8"
 services:
   ome:
-    image: ovenmediaengine/ovenmediaengine:latest
+    image: airensoft/ovenmediaengine:latest
     ports:
       - "1937:1937"
       - "81:81"
