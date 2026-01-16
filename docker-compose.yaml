@@ -1,0 +1,15 @@
+version: "3.8"
+services:
+  ome:
+    image: ovenmediaengine/ovenmediaengine:latest
+    ports:
+      - "1937:1937"
+      - "81:81"
+      - "8888:8888"
+      - "4445:4445"
+    volumes:
+      - ./Server.xml:/etc/ome/Server.xml
+      - ome_hls:/var/ome/hls
+
+volumes:
+  ome_hls:
